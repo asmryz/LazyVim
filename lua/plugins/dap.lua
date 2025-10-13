@@ -46,6 +46,7 @@ return {
 
           cwd = "${workspaceFolder}",
           stopOnEntry = false,
+          exitAfterDebug = true,
           terminal = "integrated",
         },
       }
